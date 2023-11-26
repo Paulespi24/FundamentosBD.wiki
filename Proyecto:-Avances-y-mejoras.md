@@ -1,7 +1,3 @@
-**Lenguaje:**
-
-Scala 3.3.1 fue seleccionado por su capacidad de expresar patrones de diseño de manera concisa y funcional. La interoperabilidad con Java facilita la conexión con la base de datos y la manipulación de datos.
-
 **1. Conexión a la Base de Datos:**
 
 La implementación se basó en la utilización de la biblioteca Slick para la conexión a la base de datos NorthWind. Slick proporciona un conjunto de abstracciones para interactuar con bases de datos relacionales de manera funcional en Scala. Se estableció una conexión segura y eficiente, garantizando la integridad y seguridad de la información.
