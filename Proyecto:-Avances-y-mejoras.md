@@ -20,4 +20,4 @@ Se realizaron consultas para listar datos de las diferentes entidades presentes 
 
 [Home](https://github.com/Paulespi24/FundamentosBD/wiki)
 
-
+[Acerca del Prototipo](https://github.com/Paulespi24/FundamentosBD/wiki/Base-de-Datos-Prototipo-0.1)
